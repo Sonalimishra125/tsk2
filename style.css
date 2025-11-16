@@ -1,0 +1,29 @@
+ *{
+    background-color: rgb(245, 131, 131);
+} 
+/* #body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0 ;
+} */ 
+
+ body {
+      display: flex;
+      justify-content: center; /* horizontal center */
+      align-items: center;     /* vertical center */
+      min-height: 10vh;
+       /* height: 100vh; */
+       margin: 20px ;
+ }
+#btn{
+    padding: 10px;
+    font-size: 25px;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255); 
+    border: 2px solid black;
+    justify-content: center;
+    align-items: center;
+}
